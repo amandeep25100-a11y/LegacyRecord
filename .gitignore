@@ -1,0 +1,71 @@
+# Python Backend
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/*.pyd
+backend/.Python
+backend/pip-log.txt
+backend/pip-delete-this-directory.txt
+backend/.env
+backend/.venv
+backend/env/
+backend/ENV/
+
+# AI Models and Data
+backend/models/
+backend/memories/
+backend/chromadb_storage/
+backend/*.pt
+backend/*.pth
+backend/*.onnx
+
+# Logs
+backend/*.log
+backend/logs/
+
+# Android
+android/.gradle/
+android/.idea/
+android/local.properties
+android/build/
+android/app/build/
+android/captures/
+android/.externalNativeBuild/
+android/.cxx/
+android/*.iml
+android/*.apk
+android/*.ap_
+android/*.aab
+
+# Android Studio
+android/.idea/workspace.xml
+android/.idea/tasks.xml
+android/.idea/gradle.xml
+android/.idea/assetWizardSettings.xml
+android/.idea/dictionaries
+android/.idea/libraries
+android/.idea/caches
+android/.idea/modules.xml
+android/.idea/navEditor.xml
+
+# Keystore files
+android/*.jks
+android/*.keystore
+android/keystore.properties
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~

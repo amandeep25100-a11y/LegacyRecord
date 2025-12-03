@@ -1,0 +1,304 @@
+2025-12-02 11:31:33,751 - __main__ - INFO - [server.py:45] - ================================================================================
+2025-12-02 11:31:33,751 - __main__ - INFO - [server.py:46] - LEGACY RECORD SERVER - Starting Up
+2025-12-02 11:31:33,752 - __main__ - INFO - [server.py:47] - Python Version: 3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]
+2025-12-02 11:31:33,752 - __main__ - INFO - [server.py:48] - Working Directory: C:\Users\sansk\OneDrive\Desktop\IT_APP_DEV
+2025-12-02 11:31:33,752 - __main__ - INFO - [server.py:49] - ================================================================================
+2025-12-02 11:31:33,763 - asyncio - DEBUG - [proactor_events.py:633] - Using proactor: IocpProactor
+2025-12-02 11:31:34,231 - __main__ - INFO - [server.py:102] - Loading faster-whisper model (base.en, int8)...
+2025-12-02 11:31:34,235 - urllib3.connectionpool - DEBUG - [connectionpool.py:1049] - Starting new HTTPS connection (1): huggingface.co:443
+2025-12-02 11:31:36,047 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/models/Systran/faster-whisper-base.en/revision/main HTTP/1.1" 200 1049
+2025-12-02 11:31:36,086 - urllib3.connectionpool - DEBUG - [connectionpool.py:1049] - Starting new HTTPS connection (1): huggingface.co:443
+2025-12-02 11:31:36,089 - urllib3.connectionpool - DEBUG - [connectionpool.py:1049] - Starting new HTTPS connection (1): huggingface.co:443
+2025-12-02 11:31:36,090 - urllib3.connectionpool - DEBUG - [connectionpool.py:1049] - Starting new HTTPS connection (1): huggingface.co:443
+2025-12-02 11:31:36,091 - urllib3.connectionpool - DEBUG - [connectionpool.py:1049] - Starting new HTTPS connection (1): huggingface.co:443
+2025-12-02 11:31:36,832 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /Systran/faster-whisper-base.en/resolve/3d3d5dee26484f91867d81cb899cfcf72b96be6c/model.bin HTTP/1.1" 302 0
+2025-12-02 11:31:36,833 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /Systran/faster-whisper-base.en/resolve/3d3d5dee26484f91867d81cb899cfcf72b96be6c/tokenizer.json HTTP/1.1" 307 0
+2025-12-02 11:31:36,836 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /Systran/faster-whisper-base.en/resolve/3d3d5dee26484f91867d81cb899cfcf72b96be6c/vocabulary.txt HTTP/1.1" 307 0
+2025-12-02 11:31:36,838 - filelock - DEBUG - [_api.py:331] - Attempting to acquire lock 2753419189216 on ./models\.locks\models--Systran--faster-whisper-base.en\2a166925539a16005f14ff328359f9b9adb9dc4fb631bb3b227526862e93e2ef.lock
+2025-12-02 11:31:36,839 - filelock - DEBUG - [_api.py:334] - Lock 2753419189216 acquired on ./models\.locks\models--Systran--faster-whisper-base.en\2a166925539a16005f14ff328359f9b9adb9dc4fb631bb3b227526862e93e2ef.lock
+2025-12-02 11:31:36,841 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /Systran/faster-whisper-base.en/resolve/3d3d5dee26484f91867d81cb899cfcf72b96be6c/config.json HTTP/1.1" 307 0
+2025-12-02 11:31:36,868 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /api/resolve-cache/models/Systran/faster-whisper-base.en/3d3d5dee26484f91867d81cb899cfcf72b96be6c/vocabulary.txt HTTP/1.1" 200 0
+2025-12-02 11:31:36,870 - filelock - DEBUG - [_api.py:331] - Attempting to acquire lock 2754089991248 on ./models\.locks\models--Systran--faster-whisper-base.en\ee695b8d3e3c10d488304e04468efec4ca27554a.lock
+2025-12-02 11:31:36,871 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /api/resolve-cache/models/Systran/faster-whisper-base.en/3d3d5dee26484f91867d81cb899cfcf72b96be6c/tokenizer.json HTTP/1.1" 200 0
+2025-12-02 11:31:36,871 - filelock - DEBUG - [_api.py:334] - Lock 2754089991248 acquired on ./models\.locks\models--Systran--faster-whisper-base.en\ee695b8d3e3c10d488304e04468efec4ca27554a.lock
+2025-12-02 11:31:36,873 - filelock - DEBUG - [_api.py:331] - Attempting to acquire lock 2754091374928 on ./models\.locks\models--Systran--faster-whisper-base.en\15d7bdf9ba25718ca2504eec6a8f02bc55af0a6a.lock
+2025-12-02 11:31:36,874 - filelock - DEBUG - [_api.py:334] - Lock 2754091374928 acquired on ./models\.locks\models--Systran--faster-whisper-base.en\15d7bdf9ba25718ca2504eec6a8f02bc55af0a6a.lock
+2025-12-02 11:31:36,875 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /api/resolve-cache/models/Systran/faster-whisper-base.en/3d3d5dee26484f91867d81cb899cfcf72b96be6c/config.json HTTP/1.1" 200 0
+2025-12-02 11:31:36,878 - filelock - DEBUG - [_api.py:331] - Attempting to acquire lock 2754091358528 on ./models\.locks\models--Systran--faster-whisper-base.en\594369787efe617005d199b03739ee0ead7e3ab7.lock
+2025-12-02 11:31:36,879 - filelock - DEBUG - [_api.py:334] - Lock 2754091358528 acquired on ./models\.locks\models--Systran--faster-whisper-base.en\594369787efe617005d199b03739ee0ead7e3ab7.lock
+2025-12-02 11:31:36,924 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/resolve-cache/models/Systran/faster-whisper-base.en/3d3d5dee26484f91867d81cb899cfcf72b96be6c/config.json HTTP/1.1" 200 None
+2025-12-02 11:31:36,925 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/resolve-cache/models/Systran/faster-whisper-base.en/3d3d5dee26484f91867d81cb899cfcf72b96be6c/vocabulary.txt HTTP/1.1" 200 None
+2025-12-02 11:31:36,925 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/resolve-cache/models/Systran/faster-whisper-base.en/3d3d5dee26484f91867d81cb899cfcf72b96be6c/tokenizer.json HTTP/1.1" 200 None
+2025-12-02 11:31:36,956 - filelock - DEBUG - [_api.py:364] - Attempting to release lock 2754091358528 on ./models\.locks\models--Systran--faster-whisper-base.en\594369787efe617005d199b03739ee0ead7e3ab7.lock
+2025-12-02 11:31:36,957 - filelock - DEBUG - [_api.py:367] - Lock 2754091358528 released on ./models\.locks\models--Systran--faster-whisper-base.en\594369787efe617005d199b03739ee0ead7e3ab7.lock
+2025-12-02 11:31:36,998 - filelock - DEBUG - [_api.py:364] - Attempting to release lock 2754089991248 on ./models\.locks\models--Systran--faster-whisper-base.en\ee695b8d3e3c10d488304e04468efec4ca27554a.lock
+2025-12-02 11:31:36,999 - filelock - DEBUG - [_api.py:367] - Lock 2754089991248 released on ./models\.locks\models--Systran--faster-whisper-base.en\ee695b8d3e3c10d488304e04468efec4ca27554a.lock
+2025-12-02 11:31:37,056 - filelock - DEBUG - [_api.py:364] - Attempting to release lock 2754091374928 on ./models\.locks\models--Systran--faster-whisper-base.en\15d7bdf9ba25718ca2504eec6a8f02bc55af0a6a.lock
+2025-12-02 11:31:37,056 - filelock - DEBUG - [_api.py:367] - Lock 2754091374928 released on ./models\.locks\models--Systran--faster-whisper-base.en\15d7bdf9ba25718ca2504eec6a8f02bc55af0a6a.lock
+2025-12-02 11:31:37,204 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/models/Systran/faster-whisper-base.en/xet-read-token/3d3d5dee26484f91867d81cb899cfcf72b96be6c HTTP/1.1" 200 365
+2025-12-02 11:31:50,755 - filelock - DEBUG - [_api.py:364] - Attempting to release lock 2753419189216 on ./models\.locks\models--Systran--faster-whisper-base.en\2a166925539a16005f14ff328359f9b9adb9dc4fb631bb3b227526862e93e2ef.lock
+2025-12-02 11:31:50,757 - filelock - DEBUG - [_api.py:367] - Lock 2753419189216 released on ./models\.locks\models--Systran--faster-whisper-base.en\2a166925539a16005f14ff328359f9b9adb9dc4fb631bb3b227526862e93e2ef.lock
+2025-12-02 11:31:51,774 - __main__ - INFO - [server.py:127] - Loading sentence transformer for embeddings...
+2025-12-02 11:31:51,775 - sentence_transformers.SentenceTransformer - INFO - [SentenceTransformer.py:219] - Use pytorch device_name: cuda:0
+2025-12-02 11:31:51,776 - sentence_transformers.SentenceTransformer - INFO - [SentenceTransformer.py:227] - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-02 11:31:52,047 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-12-02 11:31:52,157 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-12-02 11:31:52,164 - filelock - DEBUG - [_api.py:331] - Attempting to acquire lock 2754089483488 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\952a9b81c0bfd99800fabf352f69c7ccd46c5e43.lock
+2025-12-02 11:31:52,165 - filelock - DEBUG - [_api.py:334] - Lock 2754089483488 acquired on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\952a9b81c0bfd99800fabf352f69c7ccd46c5e43.lock
+2025-12-02 11:31:52,324 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 349
+2025-12-02 11:31:52,334 - filelock - DEBUG - [_api.py:364] - Attempting to release lock 2754089483488 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\952a9b81c0bfd99800fabf352f69c7ccd46c5e43.lock
+2025-12-02 11:31:52,335 - filelock - DEBUG - [_api.py:367] - Lock 2754089483488 released on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\952a9b81c0bfd99800fabf352f69c7ccd46c5e43.lock
+2025-12-02 11:31:52,651 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-12-02 11:31:52,720 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-12-02 11:31:52,736 - filelock - DEBUG - [_api.py:331] - Attempting to acquire lock 2754091288624 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\fd1b291129c607e5d49799f87cb219b27f98acdf.lock
+2025-12-02 11:31:52,737 - filelock - DEBUG - [_api.py:334] - Lock 2754091288624 acquired on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\fd1b291129c607e5d49799f87cb219b27f98acdf.lock
+2025-12-02 11:31:52,815 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 116
+2025-12-02 11:31:52,820 - filelock - DEBUG - [_api.py:364] - Attempting to release lock 2754091288624 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\fd1b291129c607e5d49799f87cb219b27f98acdf.lock
+2025-12-02 11:31:52,822 - filelock - DEBUG - [_api.py:367] - Lock 2754091288624 released on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\fd1b291129c607e5d49799f87cb219b27f98acdf.lock
+2025-12-02 11:31:53,140 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json HTTP/1.1" 307 0
+2025-12-02 11:31:53,205 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config_sentence_transformers.json HTTP/1.1" 200 0
+2025-12-02 11:31:53,500 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md HTTP/1.1" 307 0
+2025-12-02 11:31:53,643 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 0
+2025-12-02 11:31:53,646 - filelock - DEBUG - [_api.py:331] - Attempting to acquire lock 2754091438960 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\58d4a9a45664eb9e12de9549c548c09b6134c17f.lock
+2025-12-02 11:31:53,647 - filelock - DEBUG - [_api.py:334] - Lock 2754091438960 acquired on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\58d4a9a45664eb9e12de9549c548c09b6134c17f.lock
+2025-12-02 11:31:53,741 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/README.md HTTP/1.1" 200 None
+2025-12-02 11:31:53,749 - filelock - DEBUG - [_api.py:364] - Attempting to release lock 2754091438960 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\58d4a9a45664eb9e12de9549c548c09b6134c17f.lock
+2025-12-02 11:31:53,750 - filelock - DEBUG - [_api.py:367] - Lock 2754091438960 released on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\58d4a9a45664eb9e12de9549c548c09b6134c17f.lock
+2025-12-02 11:31:54,013 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json HTTP/1.1" 307 0
+2025-12-02 11:31:54,057 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/modules.json HTTP/1.1" 200 0
+2025-12-02 11:31:54,309 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json HTTP/1.1" 307 0
+2025-12-02 11:31:54,345 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 0
+2025-12-02 11:31:54,347 - filelock - DEBUG - [_api.py:331] - Attempting to acquire lock 2754091439504 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\59d594003bf59880a884c574bf88ef7555bb0202.lock
+2025-12-02 11:31:54,348 - filelock - DEBUG - [_api.py:334] - Lock 2754091439504 acquired on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\59d594003bf59880a884c574bf88ef7555bb0202.lock
+2025-12-02 11:31:54,389 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/sentence_bert_config.json HTTP/1.1" 200 53
+2025-12-02 11:31:54,395 - filelock - DEBUG - [_api.py:364] - Attempting to release lock 2754091439504 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\59d594003bf59880a884c574bf88ef7555bb0202.lock
+2025-12-02 11:31:54,396 - filelock - DEBUG - [_api.py:367] - Lock 2754091439504 released on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\59d594003bf59880a884c574bf88ef7555bb0202.lock
+2025-12-02 11:31:54,641 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json HTTP/1.1" 404 0
+2025-12-02 11:31:54,897 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json HTTP/1.1" 307 0
+2025-12-02 11:31:54,933 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 0
+2025-12-02 11:31:54,935 - filelock - DEBUG - [_api.py:331] - Attempting to acquire lock 2754090018896 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\72b987fd805cfa2b58c4c8c952b274a11bfd5a00.lock
+2025-12-02 11:31:54,935 - filelock - DEBUG - [_api.py:334] - Lock 2754090018896 acquired on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\72b987fd805cfa2b58c4c8c952b274a11bfd5a00.lock
+2025-12-02 11:31:54,973 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/config.json HTTP/1.1" 200 612
+2025-12-02 11:31:54,978 - filelock - DEBUG - [_api.py:364] - Attempting to release lock 2754090018896 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\72b987fd805cfa2b58c4c8c952b274a11bfd5a00.lock
+2025-12-02 11:31:54,978 - filelock - DEBUG - [_api.py:367] - Lock 2754090018896 released on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\72b987fd805cfa2b58c4c8c952b274a11bfd5a00.lock
+2025-12-02 11:31:55,327 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/model.safetensors HTTP/1.1" 302 0
+2025-12-02 11:31:55,330 - filelock - DEBUG - [_api.py:331] - Attempting to acquire lock 2754090014544 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db.lock
+2025-12-02 11:31:55,332 - filelock - DEBUG - [_api.py:334] - Lock 2754090014544 acquired on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db.lock
+2025-12-02 11:31:55,628 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/xet-read-token/c9745ed1d9f207416be6d2e6f8de32d1f16199bf HTTP/1.1" 200 365
+2025-12-02 11:32:03,515 - filelock - DEBUG - [_api.py:364] - Attempting to release lock 2754090014544 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db.lock
+2025-12-02 11:32:03,516 - filelock - DEBUG - [_api.py:367] - Lock 2754090014544 released on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db.lock
+2025-12-02 11:32:03,884 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json HTTP/1.1" 307 0
+2025-12-02 11:32:03,920 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 0
+2025-12-02 11:32:03,921 - filelock - DEBUG - [_api.py:331] - Attempting to acquire lock 2754090048624 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\c79f2b6a0cea6f4b564fed1938984bace9d30ff0.lock
+2025-12-02 11:32:03,923 - filelock - DEBUG - [_api.py:334] - Lock 2754090048624 acquired on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\c79f2b6a0cea6f4b564fed1938984bace9d30ff0.lock
+2025-12-02 11:32:03,960 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer_config.json HTTP/1.1" 200 350
+2025-12-02 11:32:03,964 - filelock - DEBUG - [_api.py:364] - Attempting to release lock 2754090048624 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\c79f2b6a0cea6f4b564fed1938984bace9d30ff0.lock
+2025-12-02 11:32:03,965 - filelock - DEBUG - [_api.py:367] - Lock 2754090048624 released on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\c79f2b6a0cea6f4b564fed1938984bace9d30ff0.lock
+2025-12-02 11:32:04,234 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=False&expand=False HTTP/1.1" 404 64
+2025-12-02 11:32:04,490 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=True&expand=False HTTP/1.1" 200 6465
+2025-12-02 11:32:04,727 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/vocab.txt HTTP/1.1" 307 0
+2025-12-02 11:32:04,764 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/vocab.txt HTTP/1.1" 200 0
+2025-12-02 11:32:04,766 - filelock - DEBUG - [_api.py:331] - Attempting to acquire lock 2754385599120 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\fb140275c155a9c7c5a3b3e0e77a9e839594a938.lock
+2025-12-02 11:32:04,767 - filelock - DEBUG - [_api.py:334] - Lock 2754385599120 acquired on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\fb140275c155a9c7c5a3b3e0e77a9e839594a938.lock
+2025-12-02 11:32:04,809 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/vocab.txt HTTP/1.1" 200 None
+2025-12-02 11:32:04,858 - filelock - DEBUG - [_api.py:364] - Attempting to release lock 2754385599120 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\fb140275c155a9c7c5a3b3e0e77a9e839594a938.lock
+2025-12-02 11:32:04,858 - filelock - DEBUG - [_api.py:367] - Lock 2754385599120 released on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\fb140275c155a9c7c5a3b3e0e77a9e839594a938.lock
+2025-12-02 11:32:05,094 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer.json HTTP/1.1" 307 0
+2025-12-02 11:32:05,128 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer.json HTTP/1.1" 200 0
+2025-12-02 11:32:05,130 - filelock - DEBUG - [_api.py:331] - Attempting to acquire lock 2754385775088 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\cb202bfe2e3c98645018a6d12f182a434c9d3e02.lock
+2025-12-02 11:32:05,131 - filelock - DEBUG - [_api.py:334] - Lock 2754385775088 acquired on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\cb202bfe2e3c98645018a6d12f182a434c9d3e02.lock
+2025-12-02 11:32:05,174 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/tokenizer.json HTTP/1.1" 200 None
+2025-12-02 11:32:05,236 - filelock - DEBUG - [_api.py:364] - Attempting to release lock 2754385775088 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\cb202bfe2e3c98645018a6d12f182a434c9d3e02.lock
+2025-12-02 11:32:05,237 - filelock - DEBUG - [_api.py:367] - Lock 2754385775088 released on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\cb202bfe2e3c98645018a6d12f182a434c9d3e02.lock
+2025-12-02 11:32:05,469 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/added_tokens.json HTTP/1.1" 404 0
+2025-12-02 11:32:05,704 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/special_tokens_map.json HTTP/1.1" 307 0
+2025-12-02 11:32:05,752 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/special_tokens_map.json HTTP/1.1" 200 0
+2025-12-02 11:32:05,753 - filelock - DEBUG - [_api.py:331] - Attempting to acquire lock 2754385775088 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\e7b0375001f109a6b8873d756ad4f7bbb15fbaa5.lock
+2025-12-02 11:32:05,754 - filelock - DEBUG - [_api.py:334] - Lock 2754385775088 acquired on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\e7b0375001f109a6b8873d756ad4f7bbb15fbaa5.lock
+2025-12-02 11:32:05,797 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/special_tokens_map.json HTTP/1.1" 200 112
+2025-12-02 11:32:05,802 - filelock - DEBUG - [_api.py:364] - Attempting to release lock 2754385775088 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\e7b0375001f109a6b8873d756ad4f7bbb15fbaa5.lock
+2025-12-02 11:32:05,803 - filelock - DEBUG - [_api.py:367] - Lock 2754385775088 released on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\e7b0375001f109a6b8873d756ad4f7bbb15fbaa5.lock
+2025-12-02 11:32:06,042 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/chat_template.jinja HTTP/1.1" 404 0
+2025-12-02 11:32:06,341 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json HTTP/1.1" 307 0
+2025-12-02 11:32:06,376 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "HEAD /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 0
+2025-12-02 11:32:06,379 - filelock - DEBUG - [_api.py:331] - Attempting to acquire lock 2754090788480 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\d1514c3162bbe87b343f565fadc62e6c06f04f03.lock
+2025-12-02 11:32:06,380 - filelock - DEBUG - [_api.py:334] - Lock 2754090788480 acquired on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\d1514c3162bbe87b343f565fadc62e6c06f04f03.lock
+2025-12-02 11:32:06,413 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/c9745ed1d9f207416be6d2e6f8de32d1f16199bf/1_Pooling%2Fconfig.json HTTP/1.1" 200 190
+2025-12-02 11:32:06,418 - filelock - DEBUG - [_api.py:364] - Attempting to release lock 2754090788480 on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\d1514c3162bbe87b343f565fadc62e6c06f04f03.lock
+2025-12-02 11:32:06,419 - filelock - DEBUG - [_api.py:367] - Lock 2754090788480 released on C:\Users\sansk\.cache\huggingface\hub\.locks\models--sentence-transformers--all-MiniLM-L6-v2\d1514c3162bbe87b343f565fadc62e6c06f04f03.lock
+2025-12-02 11:32:06,669 - urllib3.connectionpool - DEBUG - [connectionpool.py:544] - https://huggingface.co:443 "GET /api/models/sentence-transformers/all-MiniLM-L6-v2 HTTP/1.1" 200 6947
+2025-12-02 11:32:07,641 - __main__ - INFO - [server.py:138] - Initializing ChromaDB...
+2025-12-02 11:32:07,819 - chromadb.config - DEBUG - [config.py:363] - Starting component System
+2025-12-02 11:32:07,820 - chromadb.config - DEBUG - [config.py:363] - Starting component Posthog
+2025-12-02 11:32:07,993 - __main__ - INFO - [server.py:154] - Database path: C:\Users\sansk\OneDrive\Desktop\IT_APP_DEV\chromadb_storage
+2025-12-02 11:32:07,993 - __main__ - INFO - [server.py:155] - Memories path: C:\Users\sansk\OneDrive\Desktop\IT_APP_DEV\memories
+2025-12-02 11:32:07,994 - __main__ - INFO - [server.py:161] - ================================================================================
+2025-12-02 11:32:07,998 - __main__ - INFO - [server.py:163] - API Docs: http://0.0.0.0:8000/docs
+2025-12-02 11:32:07,998 - __main__ - INFO - [server.py:164] - ================================================================================
+2025-12-03 02:03:13,586 - __main__ - INFO - ================================================================================
+2025-12-03 02:03:13,627 - __main__ - INFO - ================================================================================
+2025-12-03 02:03:13,673 - __main__ - INFO - Loading Whisper model (base.en, int8)...
+2025-12-03 02:03:15,809 - __main__ - INFO - Loading EasyOCR model...
+2025-12-03 02:03:15,815 - easyocr.easyocr - WARNING - Downloading detection model, please wait. This may take several minutes depending upon your network connection.
+2025-12-03 02:03:18,864 - easyocr.easyocr - INFO - Download complete
+2025-12-03 02:03:18,865 - easyocr.easyocr - WARNING - Downloading recognition model, please wait. This may take several minutes depending upon your network connection.
+2025-12-03 02:03:19,865 - easyocr.easyocr - INFO - Download complete.
+2025-12-03 02:03:22,968 - __main__ - INFO - Loading sentence transformer...
+2025-12-03 02:03:22,971 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cuda:0
+2025-12-03 02:03:22,971 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-03 02:03:26,871 - __main__ - INFO - Initializing ChromaDB...
+2025-12-03 02:03:26,932 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-12-03 02:03:27,251 - __main__ - INFO - ================================================================================
+2025-12-03 02:03:27,256 - __main__ - INFO - API Docs: http://0.0.0.0:8000/docs
+2025-12-03 02:03:27,256 - __main__ - INFO - ================================================================================
+2025-12-03 02:06:17,855 - __main__ - INFO - ================================================================================
+2025-12-03 02:06:17,870 - __main__ - INFO - ================================================================================
+2025-12-03 02:06:17,919 - __main__ - INFO - Loading Whisper model (base.en, int8)...
+2025-12-03 02:06:19,570 - __main__ - INFO - Loading EasyOCR model...
+2025-12-03 02:06:22,379 - __main__ - INFO - Loading sentence transformer...
+2025-12-03 02:06:22,381 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cuda:0
+2025-12-03 02:06:22,382 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-03 02:06:26,306 - __main__ - INFO - Initializing ChromaDB...
+2025-12-03 02:06:26,365 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-12-03 02:06:26,597 - __main__ - INFO - ================================================================================
+2025-12-03 02:06:26,603 - __main__ - INFO - API Docs: http://0.0.0.0:8000/docs
+2025-12-03 02:06:26,603 - __main__ - INFO - ================================================================================
+2025-12-03 02:09:28,033 - __main__ - INFO - ================================================================================
+2025-12-03 02:09:28,046 - __main__ - INFO - ================================================================================
+2025-12-03 02:09:28,093 - __main__ - INFO - Loading Whisper model (base.en, int8)...
+2025-12-03 02:09:29,694 - __main__ - INFO - Loading EasyOCR model...
+2025-12-03 02:09:32,577 - __main__ - INFO - Loading sentence transformer...
+2025-12-03 02:09:32,579 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cuda:0
+2025-12-03 02:09:32,579 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-12-03 02:09:36,013 - __main__ - INFO - Initializing ChromaDB...
+2025-12-03 02:09:36,073 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-12-03 02:09:36,307 - __main__ - INFO - ================================================================================
+2025-12-03 02:09:36,313 - __main__ - INFO - API Docs: http://0.0.0.0:8000/docs
+2025-12-03 02:09:36,314 - __main__ - INFO - ================================================================================
+2025-12-03 07:34:27,020 - __main__ - INFO - Starting server on http://0.0.0.0:8000
+2025-12-03 07:34:27,021 - __main__ - INFO - Android app should connect to: http://<your-pc-ip>:8000
+2025-12-03 07:34:27,021 - __main__ - INFO - Files saved AS IS - no OCR, no transcription
+2025-12-03 07:34:27,068 - __main__ - INFO - ================================================================================
+2025-12-03 07:34:27,068 - __main__ - INFO - LEGACY RECORD - Starting Up (Simple Mode)
+2025-12-03 07:34:27,068 - __main__ - INFO - Saving all media files AS IS (no OCR, no transcription)
+2025-12-03 07:34:27,068 - __main__ - INFO - ================================================================================
+2025-12-03 07:35:27,680 - __main__ - INFO - Starting server on http://0.0.0.0:8000
+2025-12-03 07:35:27,681 - __main__ - INFO - Android app should connect to: http://<your-pc-ip>:8000
+2025-12-03 07:35:27,681 - __main__ - INFO - Files saved AS IS - no OCR, no transcription
+2025-12-03 07:35:27,730 - __main__ - INFO - ================================================================================
+2025-12-03 07:35:27,730 - __main__ - INFO - LEGACY RECORD - Starting Up (Simple Mode)
+2025-12-03 07:35:27,731 - __main__ - INFO - Saving all media files AS IS (no OCR, no transcription)
+2025-12-03 07:35:27,731 - __main__ - INFO - ================================================================================
+2025-12-03 07:36:12,665 - __main__ - INFO - [20251203_073612_664953] Image upload request
+2025-12-03 07:36:12,666 - __main__ - INFO - [20251203_073612_664953] Image saved: memories\images\image_20251203_073612.jpg (194830 bytes)
+2025-12-03 07:36:21,708 - __main__ - INFO - [20251203_073621_708506] Video upload request
+2025-12-03 07:36:21,711 - __main__ - INFO - [20251203_073621_708506] Video saved: memories\videos\video_20251203_073621.mp4 (1721753 bytes)
+2025-12-03 07:41:09,800 - __main__ - INFO - Starting server on http://0.0.0.0:8000
+2025-12-03 07:41:09,800 - __main__ - INFO - Android app should connect to: http://<your-pc-ip>:8000
+2025-12-03 07:41:09,800 - __main__ - INFO - Files saved AS IS - no OCR, no transcription
+2025-12-03 07:41:09,871 - __main__ - INFO - ================================================================================
+2025-12-03 07:41:09,872 - __main__ - INFO - LEGACY RECORD - Starting Up (Simple Mode)
+2025-12-03 07:41:09,872 - __main__ - INFO - Saving all media files AS IS (no OCR, no transcription)
+2025-12-03 07:41:09,872 - __main__ - INFO - ================================================================================
+2025-12-03 07:43:51,220 - __main__ - INFO - Starting server on http://0.0.0.0:8000
+2025-12-03 07:43:51,220 - __main__ - INFO - Android app should connect to: http://<your-pc-ip>:8000
+2025-12-03 07:43:51,220 - __main__ - INFO - Files saved AS IS - no OCR, no transcription
+2025-12-03 07:43:51,266 - __main__ - INFO - ================================================================================
+2025-12-03 07:43:51,266 - __main__ - INFO - LEGACY RECORD - Starting Up (Simple Mode)
+2025-12-03 07:43:51,266 - __main__ - INFO - Saving all media files AS IS (no OCR, no transcription)
+2025-12-03 07:43:51,267 - __main__ - INFO - ================================================================================
+2025-12-03 07:44:37,687 - __main__ - INFO - [20251203_074437_686955] Image upload request
+2025-12-03 07:44:37,688 - __main__ - INFO - [20251203_074437_686955] Image saved: memories\images\image_20251203_074437.jpg (162248 bytes)
+2025-12-03 07:44:47,941 - __main__ - INFO - [20251203_074447_941499] Video upload request
+2025-12-03 07:44:47,944 - __main__ - INFO - [20251203_074447_941499] Video saved: memories\videos\video_20251203_074447.mp4 (1721753 bytes)
+2025-12-03 07:50:18,875 - __main__ - INFO - Starting server on http://0.0.0.0:8000
+2025-12-03 07:50:18,876 - __main__ - INFO - Android app should connect to: http://<your-pc-ip>:8000
+2025-12-03 07:50:18,876 - __main__ - INFO - Files saved AS IS - no OCR, no transcription
+2025-12-03 07:50:18,920 - __main__ - INFO - ================================================================================
+2025-12-03 07:50:18,920 - __main__ - INFO - LEGACY RECORD - Starting Up (Simple Mode)
+2025-12-03 07:50:18,920 - __main__ - INFO - Saving all media files AS IS (no OCR, no transcription)
+2025-12-03 07:50:18,921 - __main__ - INFO - ================================================================================
+2025-12-03 14:36:03,621 - __main__ - INFO - Starting server on http://0.0.0.0:8000
+2025-12-03 14:36:03,645 - __main__ - INFO - Android app should connect to: http://<your-pc-ip>:8000
+2025-12-03 14:36:03,645 - __main__ - INFO - Files saved AS IS - no OCR, no transcription
+2025-12-03 14:36:03,711 - __main__ - INFO - ================================================================================
+2025-12-03 14:36:03,712 - __main__ - INFO - LEGACY RECORD - Starting Up
+2025-12-03 14:36:03,712 - __main__ - INFO - Audio: Whisper transcription enabled
+2025-12-03 14:36:03,712 - __main__ - INFO - Images/Videos: Saved AS IS (no processing)
+2025-12-03 14:36:03,713 - __main__ - INFO - ================================================================================
+2025-12-03 14:36:03,713 - __main__ - INFO - Loading Whisper model (base)...
+2025-12-03 14:36:05,206 - __main__ - INFO - Whisper model loaded successfully
+2025-12-03 14:36:05,246 - __main__ - INFO - Loaded 4 memories from storage
+2025-12-03 14:37:56,540 - __main__ - INFO - Starting server on http://0.0.0.0:8000
+2025-12-03 14:37:56,541 - __main__ - INFO - Android app should connect to: http://<your-pc-ip>:8000
+2025-12-03 14:37:56,541 - __main__ - INFO - Files saved AS IS - no OCR, no transcription
+2025-12-03 14:37:56,604 - __main__ - INFO - ================================================================================
+2025-12-03 14:37:56,605 - __main__ - INFO - LEGACY RECORD - Starting Up
+2025-12-03 14:37:56,605 - __main__ - INFO - Audio: Whisper transcription enabled
+2025-12-03 14:37:56,605 - __main__ - INFO - Images/Videos: Saved AS IS (no processing)
+2025-12-03 14:37:56,606 - __main__ - INFO - ================================================================================
+2025-12-03 14:37:56,606 - __main__ - INFO - Loading Whisper model (base)...
+2025-12-03 14:37:58,097 - __main__ - INFO - Whisper model loaded successfully
+2025-12-03 14:37:58,098 - __main__ - INFO - Loaded 4 memories from storage
+2025-12-03 14:44:06,575 - __main__ - INFO - Starting server on http://0.0.0.0:8000
+2025-12-03 14:44:06,576 - __main__ - INFO - Android app should connect to: http://<your-pc-ip>:8000
+2025-12-03 14:44:06,577 - __main__ - INFO - Files saved AS IS - no OCR, no transcription
+2025-12-03 14:44:06,668 - __main__ - INFO - ================================================================================
+2025-12-03 14:44:06,669 - __main__ - INFO - LEGACY RECORD - Starting Up
+2025-12-03 14:44:06,669 - __main__ - INFO - Audio: Whisper transcription enabled
+2025-12-03 14:44:06,669 - __main__ - INFO - Images/Videos: Saved AS IS (no processing)
+2025-12-03 14:44:06,669 - __main__ - INFO - ================================================================================
+2025-12-03 14:44:06,670 - __main__ - INFO - Loading Whisper model (base)...
+2025-12-03 14:44:08,067 - __main__ - INFO - Whisper model loaded successfully
+2025-12-03 14:44:08,069 - __main__ - INFO - Loaded 4 memories from storage
+2025-12-03 14:45:57,909 - __main__ - INFO - Starting server on http://0.0.0.0:8000
+2025-12-03 14:45:57,910 - __main__ - INFO - Android app should connect to: http://<your-pc-ip>:8000
+2025-12-03 14:45:57,910 - __main__ - INFO - Files saved AS IS - no OCR, no transcription
+2025-12-03 14:45:57,976 - __main__ - INFO - ================================================================================
+2025-12-03 14:45:57,977 - __main__ - INFO - LEGACY RECORD - Starting Up
+2025-12-03 14:45:57,978 - __main__ - INFO - Audio: Whisper transcription enabled
+2025-12-03 14:45:57,978 - __main__ - INFO - Images/Videos: Saved AS IS (no processing)
+2025-12-03 14:45:57,978 - __main__ - INFO - ================================================================================
+2025-12-03 14:45:57,979 - __main__ - INFO - Loading Whisper model (base)...
+2025-12-03 14:45:59,381 - __main__ - INFO - Whisper model loaded successfully
+2025-12-03 14:45:59,382 - __main__ - INFO - Loaded 4 memories from storage
+2025-12-03 14:47:16,624 - __main__ - INFO - Starting server on http://0.0.0.0:8000
+2025-12-03 14:47:16,625 - __main__ - INFO - Android app should connect to: http://<your-pc-ip>:8000
+2025-12-03 14:47:16,625 - __main__ - INFO - Files saved AS IS - no OCR, no transcription
+2025-12-03 14:47:16,690 - __main__ - INFO - ================================================================================
+2025-12-03 14:47:16,691 - __main__ - INFO - LEGACY RECORD - Starting Up
+2025-12-03 14:47:16,691 - __main__ - INFO - Audio: Whisper transcription enabled
+2025-12-03 14:47:16,691 - __main__ - INFO - Images/Videos: Saved AS IS (no processing)
+2025-12-03 14:47:16,692 - __main__ - INFO - ================================================================================
+2025-12-03 14:47:16,692 - __main__ - INFO - Loading Whisper model (base)...
+2025-12-03 14:47:18,062 - __main__ - INFO - Whisper model loaded successfully
+2025-12-03 14:47:18,063 - __main__ - INFO - Loaded 4 memories from storage
+2025-12-03 14:53:33,095 - __main__ - INFO - Starting server on http://0.0.0.0:8000
+2025-12-03 14:53:33,096 - __main__ - INFO - Android app should connect to: http://<your-pc-ip>:8000
+2025-12-03 14:53:33,096 - __main__ - INFO - Files saved AS IS - no OCR, no transcription
+2025-12-03 14:53:33,162 - __main__ - INFO - ================================================================================
+2025-12-03 14:53:33,163 - __main__ - INFO - LEGACY RECORD - Starting Up
+2025-12-03 14:53:33,163 - __main__ - INFO - Audio: Whisper transcription enabled
+2025-12-03 14:53:33,163 - __main__ - INFO - Images/Videos: Saved AS IS (no processing)
+2025-12-03 14:53:33,163 - __main__ - INFO - ================================================================================
+2025-12-03 14:53:33,164 - __main__ - INFO - Loading Whisper model (base)...
+2025-12-03 14:53:34,559 - __main__ - INFO - Whisper model loaded successfully
+2025-12-03 14:53:34,560 - __main__ - INFO - Loaded 4 memories from storage
+2025-12-03 14:54:49,773 - __main__ - INFO - Starting server on http://0.0.0.0:8000
+2025-12-03 14:54:49,773 - __main__ - INFO - Android app should connect to: http://<your-pc-ip>:8000
+2025-12-03 14:54:49,774 - __main__ - INFO - Files saved AS IS - no OCR, no transcription
+2025-12-03 14:54:49,843 - __main__ - INFO - ================================================================================
+2025-12-03 14:54:49,844 - __main__ - INFO - LEGACY RECORD - Starting Up
+2025-12-03 14:54:49,844 - __main__ - INFO - Audio: Whisper transcription enabled
+2025-12-03 14:54:49,845 - __main__ - INFO - Images/Videos: Saved AS IS (no processing)
+2025-12-03 14:54:49,845 - __main__ - INFO - ================================================================================
+2025-12-03 14:54:49,845 - __main__ - INFO - Loading Whisper model (base)...
+2025-12-03 14:54:51,230 - __main__ - INFO - Whisper model loaded successfully
+2025-12-03 14:54:51,232 - __main__ - INFO - Loaded 4 memories from storage
+2025-12-03 14:55:22,813 - __main__ - INFO - [20251203_145522_813848] Audio upload request
+2025-12-03 14:55:22,815 - __main__ - INFO - [20251203_145522_813848] Audio saved: memories\audio\audio_20251203_145522.m4a (104321 bytes)
+2025-12-03 14:55:22,816 - __main__ - INFO - [20251203_145522_813848] Transcribing audio...
+2025-12-03 14:55:27,091 - __main__ - INFO - [20251203_145522_813848] Transcription: Hello, good morning. This is Aman Deep Das and this is our project Legacy Record....
+2025-12-03 14:55:27,093 - __main__ - INFO - [20251203_145522_813848] Audio transcribed and saved successfully
+2025-12-03 14:56:36,560 - __main__ - INFO - [20251203_145636_560181] Image upload request
+2025-12-03 14:56:36,562 - __main__ - INFO - [20251203_145636_560181] Image saved: memories\images\image_20251203_145636.jpg (194830 bytes)

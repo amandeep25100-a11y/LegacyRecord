@@ -1,0 +1,29 @@
+# Legacy Record - Backend Dependencies
+# Python 3.10+ Required
+
+# Web Framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+
+# AI/ML - CRITICAL: Use faster-whisper, NOT openai-whisper
+faster-whisper>=1.0.3
+torch>=2.1.0
+torchaudio>=2.1.0
+
+# Vector Database
+chromadb>=0.5.0
+
+# Embeddings
+sentence-transformers>=2.2.0
+
+# Image/Video Processing
+easyocr>=1.7.0
+pillow>=10.0.0
+opencv-python>=4.8.0
+moviepy>=1.0.3
+
+# Utilities
+pydantic>=2.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.0

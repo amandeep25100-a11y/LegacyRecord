@@ -1,0 +1,57 @@
+[
+  {
+    "id": "20251203_073612_664953",
+    "type": "image",
+    "filename": "image_20251203_073612.jpg",
+    "filepath": "memories\\images\\image_20251203_073612.jpg",
+    "timestamp": "2025-12-03T07:36:12.666486",
+    "size": 194830,
+    "description": "Image captured at 20251203_073612"
+  },
+  {
+    "id": "20251203_073621_708506",
+    "type": "video",
+    "filename": "video_20251203_073621.mp4",
+    "filepath": "memories\\videos\\video_20251203_073621.mp4",
+    "timestamp": "2025-12-03T07:36:21.711753",
+    "size": 1721753,
+    "description": "Video recorded at 20251203_073621"
+  },
+  {
+    "id": "20251203_074437_686955",
+    "type": "image",
+    "filename": "image_20251203_074437.jpg",
+    "filepath": "memories\\images\\image_20251203_074437.jpg",
+    "timestamp": "2025-12-03T07:44:37.689267",
+    "size": 162248,
+    "description": "Image captured at 20251203_074437"
+  },
+  {
+    "id": "20251203_074447_941499",
+    "type": "video",
+    "filename": "video_20251203_074447.mp4",
+    "filepath": "memories\\videos\\video_20251203_074447.mp4",
+    "timestamp": "2025-12-03T07:44:47.944363",
+    "size": 1721753,
+    "description": "Video recorded at 20251203_074447"
+  },
+  {
+    "id": "20251203_145522_813848",
+    "type": "audio",
+    "filename": "audio_20251203_145522.m4a",
+    "filepath": "memories\\audio\\audio_20251203_145522.m4a",
+    "timestamp": "2025-12-03T14:55:27.092363",
+    "size": 104321,
+    "transcription": "Hello, good morning. This is Aman Deep Das and this is our project Legacy Record.",
+    "description": "Hello, good morning. This is Aman Deep Das and this is our project Legacy Record."
+  },
+  {
+    "id": "20251203_145636_560181",
+    "type": "image",
+    "filename": "image_20251203_145636.jpg",
+    "filepath": "memories\\images\\image_20251203_145636.jpg",
+    "timestamp": "2025-12-03T14:56:36.562874",
+    "size": 194830,
+    "description": "Image captured at 20251203_145636"
+  }
+]
